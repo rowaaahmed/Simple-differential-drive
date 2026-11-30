@@ -32,7 +32,7 @@ mobile_robot/
 
 ## Requirements
 
-- Ubuntu with ROS 2 (Humble or newer)
+- Ubuntu with ROS 2 Humble 
 - Arduino connected over USB on **`/dev/ttyACM0`**, running a sketch that reads `left_pwm,right_pwm\n` at **115200 baud**
 - ROS 2 packages:
 
