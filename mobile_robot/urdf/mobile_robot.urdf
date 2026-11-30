@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<robot name="mobile_robot">
+
+    <link name="base_link">
+
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <box size="0.20 0.15 0.05"/>
+            </geometry>
+            <material name="blue">
+                <color rgba="0.1 0.3 0.8 1"/>
+            </material>
+        </visual>
+
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0"/>
+            <geometry>
+                <box size="0.20 0.15 0.05"/>
+            </geometry>
+        </collision>
+
+    </link>
+
+    <!-- Left wheel -->
+    <link name="left_wheel_link">
+
+        <visual>
+            <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+            <geometry>
+                <cylinder radius="0.033" length="0.020"/>
+            </geometry>
+            <material name="black">
+                <color rgba="0.1 0.1 0.1 1"/>
+            </material>
+        </visual>
+
+    </link>
+
+    <!-- Left wheel joint -->
+    <joint name="left_wheel_joint" type="continuous">
+
+        <parent link="base_link"/>
+        <child link="left_wheel_link"/>
+
+        <origin xyz="0 0.08 -0.041" rpy="0 0 0"/>
+
+        <axis xyz="0 -1 0"/>
+
+    </joint>
+
+    <!-- Right wheel -->
+    <link name="right_wheel_link">
+
+        <visual>
+            <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+            <geometry>
+                <cylinder radius="0.033" length="0.020"/>
+            </geometry>
+            <material name="black">
+                <color rgba="0.1 0.1 0.1 1"/>
+            </material>
+        </visual>
+
+    </link>
+
+    <!-- Right wheel joint -->
+    <joint name="right_wheel_joint" type="continuous">
+
+        <parent link="base_link"/>
+        <child link="right_wheel_link"/>
+
+        <origin xyz="0 -0.08 -0.041" rpy="0 0 0"/>
+
+        <axis xyz="0 -1 0"/>
+
+    </joint>
+
+
+</robot>
