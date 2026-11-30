@@ -104,7 +104,6 @@ In RViz2, set **Fixed Frame** to `base_link`, then add a **RobotModel** display 
 ### Terminal 2: keyboard teleoperation
 
 ```bash
-source /opt/ros/$ROS_DISTRO/setup.bash
 ros2 run teleop_twist_keyboard teleop_twist_keyboard
 ```
 
